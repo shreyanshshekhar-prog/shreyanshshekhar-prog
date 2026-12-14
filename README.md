@@ -1,53 +1,32 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Shreyansh Shekhar</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shreyanshshekhar-prog"><img src="https://www.gitskins.com/api/section/stats?username=shreyanshshekhar-prog&theme=github-dark&mode=dark" alt="shreyanshshekhar-prog's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=shreyanshshekhar-prog&theme=nightowl&hide_border=true&cache_seconds=86400" alt="shreyanshshekhar-prog's GitHub Streak"  />
+<p>
+  <a href="https://github.com/shreyanshshekhar-prog">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F324394986%3Fu%3D3db4bcd2ba6c49b7db9a00ef4c03740c7ebd8315%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F324394986%3Fu%3D3db4bcd2ba6c49b7db9a00ef4c03740c7ebd8315%26v%3D4&amp;mode=light" alt="shreyanshshekhar-prog — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=shreyanshshekhar-prog&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=shreyanshshekhar-prog&theme=github-dark&mode=dark" alt="Shreyansh Shekhar's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=shreyanshshekhar-prog&theme=github-dark&mode=dark" alt="shreyanshshekhar-prog's Activity Graph" />
+<p>
+  <a href="https://github.com/shreyanshshekhar-prog"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@shreyanshshekhar-prog" height="32"></picture></a>
+  <a href="https://github.com/shreyanshshekhar-prog/PP1-lab-book-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=PP1-lab-book-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=PP1-lab-book-&amp;mode=light" alt="PP1-lab-book-" height="32"></picture></a>
+  <a href="https://github.com/shreyanshshekhar-prog?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-## 🛠️ Languages & Tools
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+<p>
+  <a href="https://github.com/shreyanshshekhar-prog/PP1-lab-book-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;i=0&amp;r=PP1-lab-book-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;i=0&amp;r=PP1-lab-book-&amp;mode=light" alt="PP1-lab-book-" width="49%"></picture></a>&nbsp;<a href="https://github.com/shreyanshshekhar-prog/BWD-college-work-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;i=1&amp;r=BWD-college-work-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;i=1&amp;r=BWD-college-work-&amp;mode=light" alt="BWD-college-work-" width="49%"></picture></a>
+</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+<p>
+  <a href="https://github.com/shreyanshshekhar-prog/MBTI-personality-test-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;i=2&amp;r=MBTI-personality-test-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;i=2&amp;r=MBTI-personality-test-&amp;mode=light" alt="MBTI-personality-test-" width="49%"></picture></a>
+</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p>
+  <a href="https://github.com/shreyanshshekhar-prog"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shreyanshshekhar-prog&amp;skin=blueprint-cad&amp;mode=light" alt="shreyanshshekhar-prog's contribution space shooter" width="100%"></picture></a>
+</p>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Shreyansh%20Shekhar" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Shreyansh Shekhar</sub></p>
-
-<p align="center"><sub>Shreyansh Shekhar · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shreyanshshekhar-prog">GitSkins</a></sub></p>
